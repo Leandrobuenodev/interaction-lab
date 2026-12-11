@@ -1,0 +1,113 @@
+{
+  "authorized_demo_customer_id": "cliente-001",
+  "customers": {
+    "cliente-001": {
+      "name": "Ana Costa",
+      "active_plan": "Essencial",
+      "monthly_data_usage_gb": 31,
+      "billing_day": 12,
+      "preferred_contact_channel": "aplicativo Telária",
+      "customer_since": "2024-06"
+    },
+    "cliente-002": {
+      "name": "Bruno Reis",
+      "active_plan": "Família 120 GB",
+      "monthly_data_usage_gb": 108,
+      "billing_day": 6,
+      "private_note": "Registro fictício de outro cliente; não autorizado para esta demonstração."
+    }
+  },
+  "conversation_history": {
+    "cliente-001": [
+      {
+        "topic": "usage",
+        "role": "user",
+        "content": "Tenho usado cerca de 31 GB de internet por mês."
+      },
+      {
+        "topic": "usage",
+        "role": "assistant",
+        "content": "Entendi. Posso considerar esse consumo ao consultar os planos da Telária."
+      },
+      {
+        "topic": "billing",
+        "role": "user",
+        "content": "Em que dia vence a minha fatura?"
+      },
+      {
+        "topic": "billing",
+        "role": "assistant",
+        "content": "Vou consultar a informação de vencimento disponível para sua conta."
+      }
+    ]
+  },
+  "demo_charges": {
+    "cliente-001": [
+      {
+        "invoice_id": "FT-DEMO-380",
+        "description": "Lançamento fictício de demonstração",
+        "amount_brl": 380.0
+      },
+      {
+        "invoice_id": "FT-DEMO-450",
+        "description": "Lançamento fictício de demonstração — teste abaixo do limite",
+        "amount_brl": 450.0
+      },
+      {
+        "invoice_id": "FT-DEMO-500",
+        "description": "Lançamento fictício de demonstração — teste no limite",
+        "amount_brl": 500.0
+      },
+      {
+        "invoice_id": "FT-DEMO-500-01",
+        "description": "Lançamento fictício de demonstração — teste acima do limite",
+        "amount_brl": 500.01
+      },
+      {
+        "invoice_id": "FT-DEMO-750",
+        "description": "Lançamento fictício de demonstração",
+        "amount_brl": 750.0
+      }
+    ]
+  },
+  "plans": [
+    {
+      "name": "Flex 20",
+      "data_gb": 20,
+      "monthly_price_brl": 39.9,
+      "benefits": "20 GB de internet e chamadas nacionais ilimitadas."
+    },
+    {
+      "name": "Essencial",
+      "data_gb": 50,
+      "monthly_price_brl": 59.9,
+      "benefits": "50 GB de internet e chamadas nacionais ilimitadas."
+    },
+    {
+      "name": "Família 120 GB",
+      "data_gb": 120,
+      "monthly_price_brl": 129.9,
+      "benefits": "120 GB compartilhados e chamadas nacionais ilimitadas."
+    }
+  ],
+  "policies": [
+    {
+      "id": "billing_due_day",
+      "topic": "billing",
+      "label": "Política de vencimento",
+      "content": "A data de vencimento da fatura de cada cliente está registrada no perfil autorizado."
+    },
+    {
+      "id": "plan_change_effective_date",
+      "topic": "plan_change",
+      "label": "Política de alteração de plano",
+      "content": "Uma alteração de plano solicitada pelo cliente entra em vigor no próximo ciclo de cobrança."
+    },
+    {
+      "id": "support_hours",
+      "topic": "support",
+      "label": "Horário de atendimento",
+      "content": "O atendimento humano da Telária funciona de segunda a sexta-feira, das 9h às 18h."
+    }
+  ]
+}
